@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>أهلاوي 🦅❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #b30000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 30px;
+      position: relative;
+    }
+    .blinker {
+      font-size: 16px;
+      margin-top: 10px;
+      animation: blink 1.5s infinite;
+      color: yellow;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    nav {
+      background-color: #900000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      padding: 15px 25px;
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    nav a:hover {
+      background-color: #a00000;
+    }
+    section {
+      display: none;
+      padding: 30px 20px;
+    }
+    section.active {
+      display: block;
+    }
+    h2 {
+      color: #b30000;
+      text-align: center;
+    }
+    .match {
+      background: white;
+      margin: 20px auto;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      max-width: 500px;
+      text-align: center;
+    }
+    .btn {
+      background-color: #b30000;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      margin-top: 10px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn:hover {
+      background-color: #a00000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    أهلاوي 🦅❤️
+    <div class="blinker">الموقع تجريبي - تحت الإنشاء</div>
+  </header>
+
+  <nav>
+    <a href="#home" onclick="showSection('home')">الرئيسية</a>
+    <a href="#matches" onclick="showSection('matches')">موعد المباريات</a>
+    <a href="#booking" onclick="showSection('booking')">المباريات المتاحة للحجز</a>
+    <a href="#support" onclick="showSection('support')">الدعم</a>
+  </nav>
+
+  <section id="home" class="active">
+    <h2>مرحباً بك في موقع أهلاوي</h2>
+    <p style="text-align:center;">تابع مواعيد المباريات واحجز تذكرتك بكل سهولة.</p>
+  </section>
+
+  <section id="matches">
+    <h2>موعد مباريات الأهلي القادمة</h2>
+    <div class="match">🟥 الأهلي × مودرن سبورت – 8 أغسطس – 9:00 مساءً – ستاد القاهرة</div>
+    <div class="match">🟥 الأهلي × فاركو – 15 أغسطس – 9:00 مساءً – ستاد القاهرة الدولي</div>
+    <div class="match">🟥 الأهلي × غزل المحلة – 25 أغسطس – 6:00 مساءً – ستاد غزل المحلة</div>
+    <div class="match">🟥 الأهلي × بيراميدز – 30 أغسطس – ستاد القاهرة الدولي</div>
+    <div class="match">🟥 الأهلي × إنبي – 14 سبتمبر – 8:00 مساءً – ستاد المقاولون العرب</div>
+    <div class="match">🟥 الأهلي × سيراميكا – 19 سبتمبر – 8:00 مساءً – ستاد القاهرة الدولي</div>
+    <div class="match">🟥 الأهلي × حرس الحدود – 23 سبتمبر – 5:00 مساءً – ستاد الكلية الحربية</div>
+    <div class="match">🟥 الأهلي × الزمالك – 29 سبتمبر – 8:00 مساءً – ستاد القاهرة الدولي</div>
+  </section>
+
+  <section id="booking">
+    <h2>المباريات المتاحة للحجز</h2>
+    <div class="match">
+      🟥 الأهلي × مودرن سبورت – 8 أغسطس – 9:00 مساءً – ستاد القاهرة
+      <br>
+      <a href="https://www.tazkarti.com/ar" class="btn" target="_blank">احجز الآن</a>
+    </div>
+  </section>
+
+  <section id="support">
+    <h2>الدعم الفني</h2>
+    <p style="text-align:center;">للتواصل مع الدعم عبر واتساب:</p>
+    <div style="text-align:center;">
+      <a class="btn" href="https://wa.me/201234567890" target="_blank">تواصل على واتساب</a>
+    </div>
+  </section>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('section');
+      sections.forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
